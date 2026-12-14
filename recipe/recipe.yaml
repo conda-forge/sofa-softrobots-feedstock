@@ -12,7 +12,7 @@ source:
   sha256: 280edf9dc877d79cedf26b1ce02bbb8bec9d5541a44aacbd0ef40cb59a15574b
 
 build:
-  number: 1
+  number: 2
 
 requirements:
   build:
@@ -31,6 +31,7 @@ requirements:
     - sofa-stlib ${{ major_minor }}.*
     - python
     - pybind11
+    - pybind11-abi
   run:
     # sofa-softrobots is a devel library so it needs sofa-devel at runtime
     - sofa-devel ${{ major_minor }}.*
